@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "version_code": 6,
+  "version_name": "0.6.0-scrolling-lanes",
+  "channel": "godot-preview",
+  "package_id": "com.fables.godot.preview",
+  "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.6.0/fables-godot-preview.apk",
+  "notes": "Scrolling vertical lanes, directional enemies and creatures, smaller marked hero, lane-switch tokens and preview update checks."
+}
