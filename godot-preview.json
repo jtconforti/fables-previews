@@ -2,10 +2,10 @@
   "schema_version": 1,
   "channel": "godot-preview",
   "package_id": "com.fables.godot.preview",
-  "version_code": 9,
-  "version_name": "0.8.0-controls-roads",
-  "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.8.0/fables-godot-preview.apk",
-  "apk_sha256": "6ddadf7841bc4d2ceb956120ad4e76b17d9aaac62dd77f1807d7e86259a4d6c4",
-  "apk_bytes": 112388710,
-  "notes": "Full-width phone layout without stretching characters, painted ability icons, primary right-thumb Dash, automatic basic attacks, rounded road junctions and segmented upgrade tiers."
+  "version_code": 10,
+  "version_name": "0.9.0-skills-candidate",
+  "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.9.0/fables-godot-preview.apk",
+  "apk_sha256": "9ae955a5eea67148362c35d7596cb5b49346cedfb183842864bf122d564e4252",
+  "apk_bytes": 112714808,
+  "notes": "Upfield idle Dash, left-half hold movement, Archer and Monk kits, timed/slider/rune/focus techniques, swept arrows, AoE impacts and painted ability icons."
 }
