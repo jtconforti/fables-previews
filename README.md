@@ -1,7 +1,11 @@
 # Fables Android previews
 
-Installable preview APKs and update metadata only. Game source remains private.
+[Download Android preview 0.6 (APK, 112 MB)](https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.6.0/fables-godot-preview.apk)
 
-Android package: com.fables.godot.preview. Preview builds are separate from production.
+[Release notes](https://github.com/jtconforti/fables-previews/releases/tag/godot-preview-0.6.0)
 
-Download the APK from Releases. Android asks you to confirm installation. Future previews use the same package and signing key.
+Open the APK on your Android phone and confirm installation. It updates the existing Fables Godot Preview package (com.fables.godot.preview) and stays separate from production.
+
+Version checks are available in the Battle Lab and combat pause menu. Future APKs require Android installation confirmation.
+
+This repository contains preview binaries and update metadata only. Game source remains private.
