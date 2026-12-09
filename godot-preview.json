@@ -2,10 +2,10 @@
   "schema_version": 1,
   "channel": "godot-preview",
   "package_id": "com.fables.godot.preview",
-  "version_code": 7,
-  "version_name": "0.7.0-combat-motion",
-  "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.7.0/fables-godot-preview.apk",
-  "apk_sha256": "5d0833fc381c33c0c8db8f5145021b886155cfcbf2ce852addd9f42f5cbfd5cb",
-  "apk_bytes": 111972725,
-  "notes": "Refined hip/knee gait, shoulder raises, articulated sword and staff attacks, and directional damage reactions."
+  "version_code": 8,
+  "version_name": "0.7.1-arm-autoattack",
+  "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.7.1/fables-godot-preview.apk",
+  "apk_sha256": "45e7b7747a37f476079775d846fcd94b9d0bd7d8a823f9de72387f12dab44022",
+  "apk_bytes": 111976978,
+  "notes": "Fixes the disappearing arm during motion. Your character now automatically basic-attacks enemies in range; movement and manual skills retain priority."
 }
