@@ -5,5 +5,7 @@
   "channel": "godot-preview",
   "package_id": "com.fables.godot.preview",
   "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.6.0/fables-godot-preview.apk",
-  "notes": "Scrolling vertical lanes, directional enemies and creatures, smaller marked hero, lane-switch tokens and preview update checks."
+  "notes": "Scrolling vertical lanes, directional enemies and creatures, smaller marked hero, lane-switch tokens and preview update checks.",
+  "apk_sha256": "ea2be0a39c3455b073194a153a14dee73e01c7f29e73ecf0139ad76c91a5a47a",
+  "apk_bytes": 111956099
 }
