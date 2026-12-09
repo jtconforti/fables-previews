@@ -1,8 +1,8 @@
 # Fables Android previews
 
-[Download Android preview 0.8.0 (APK, 112 MB)](https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.8.0/fables-godot-preview.apk)
+[Download Android preview 0.9.0 (APK, 112 MB)](https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.9.0/fables-godot-preview.apk)
 
-[Release notes](https://github.com/jtconforti/fables-previews/releases/tag/godot-preview-0.8.0)
+[Release notes](https://github.com/jtconforti/fables-previews/releases/tag/godot-preview-0.9.0)
 
 Open the APK on your Android phone and confirm installation. It updates the existing Fables Godot Preview package (com.fables.godot.preview) and stays separate from production.
 
