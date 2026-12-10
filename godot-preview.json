@@ -2,10 +2,10 @@
   "schema_version": 1,
   "channel": "godot-preview",
   "package_id": "com.fables.godot.preview",
-  "version_code": 10,
-  "version_name": "0.9.0-skills-candidate",
-  "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.9.0/fables-godot-preview.apk",
-  "apk_sha256": "9ae955a5eea67148362c35d7596cb5b49346cedfb183842864bf122d564e4252",
-  "apk_bytes": 112714808,
-  "notes": "Upfield idle Dash, left-half hold movement, Archer and Monk kits, timed/slider/rune/focus techniques, swept arrows, AoE impacts and painted ability icons."
+  "version_code": 11,
+  "version_name": "0.10.0-awakening",
+  "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.10.0/fables-godot-preview.apk",
+  "apk_sha256": "6dd763515177cd167b225b823eca1ed5ece944ca7eb2e7087c1a7f57ddea9d49",
+  "apk_bytes": 122187922,
+  "notes": "New Ink and Charm awakening review, character appearance and faction selection; refined arm proportions, independent palms, glowing platform and preserved garments. Open Awakening \u00b7 Review from the Lab. Existing combat and lane events retained."
 }
