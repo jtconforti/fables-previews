@@ -2,10 +2,10 @@
   "schema_version": 1,
   "channel": "godot-preview",
   "package_id": "com.fables.godot.preview",
-  "version_code": 11,
-  "version_name": "0.10.0-awakening",
-  "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.10.0/fables-godot-preview.apk",
-  "apk_sha256": "6dd763515177cd167b225b823eca1ed5ece944ca7eb2e7087c1a7f57ddea9d49",
+  "version_code": 12,
+  "version_name": "0.11.0-faction-preview",
+  "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.11.0/fables-godot-preview.apk",
+  "apk_sha256": "27d27cd624329584792acea0312cd0c2b4b82b84be67aade61f5135a86bb1c94",
   "apk_bytes": 122187922,
-  "notes": "New Ink and Charm awakening review, character appearance and faction selection; refined arm proportions, independent palms, glowing platform and preserved garments. Open Awakening \u00b7 Review from the Lab. Existing combat and lane events retained."
+  "notes": "Four native faction classes, floating skill prompts and live combat under menus."
 }
