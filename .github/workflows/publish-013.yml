@@ -2,7 +2,7 @@ name: Publish verified Godot 0.13
 on:
   push:
     branches: [preview-install-0.13.0]
-    paths: [.github/workflows/publish-012.yml]
+    paths: [.github/workflows/publish-013.yml]
 permissions:
   contents: write
 jobs:
