@@ -2,10 +2,10 @@
   "schema_version": 1,
   "channel": "godot-preview",
   "package_id": "com.fables.godot.preview",
-  "version_code": 14,
-  "version_name": "0.13.0-movement-skills",
-  "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.13.0/fables-godot-preview.apk",
-  "apk_sha256": "ec5d76dbde30c42f3f2f07dd5c2449af9a11eb5827d726d015c18616aa33c687",
+  "version_code": 15,
+  "version_name": "0.14.0-technique-timing",
+  "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.14.0/fables-godot-preview.apk",
+  "apk_sha256": "fd9d5833cc4ad682d9a13844569d978775eb3759cb29566a35299056255f6571",
   "apk_bytes": 128936189,
-  "notes": "Articulated faction walk and run, painted combat effects, right-thumb skill prompts, tap-anywhere melee timing and a larger sequential rune trace."
+  "notes": "Six distinct rune paths with larger glowing dots, faster Monk focus taps, and tap-anywhere Archer timing."
 }
