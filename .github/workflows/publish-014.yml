@@ -1,0 +1,22 @@
+name: Publish verified Godot 0.14
+on:
+  push:
+    branches: [preview-install-0.14.0]
+    paths: [.github/workflows/publish-014.yml]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify the signed preview binary
+        run: |
+          curl --fail --location --retry 3 https://media.githubusercontent.com/media/jtconforti/fables-previews/3a878f4df13b740386f70215f904f93c99d02a70/android/0.14.0/fables-godot-preview.apk --output fables-godot-preview.apk
+          cp android/0.14.0/SHA256SUMS.txt SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+      - name: Publish the verified preview
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create godot-preview-0.14.0 fables-godot-preview.apk SHA256SUMS.txt --target main --prerelease --title 'Fables Godot preview 0.14.0' --notes 'Six distinct rune paths, faster Monk focus taps, and tap-anywhere Archer timing. Android preview build 15.'
