@@ -2,10 +2,10 @@
   "schema_version": 1,
   "channel": "godot-preview",
   "package_id": "com.fables.godot.preview",
-  "version_code": 15,
-  "version_name": "0.14.0-technique-timing",
-  "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.14.0/fables-godot-preview.apk",
-  "apk_sha256": "fd9d5833cc4ad682d9a13844569d978775eb3759cb29566a35299056255f6571",
-  "apk_bytes": 128936189,
-  "notes": "Six distinct rune paths with larger glowing dots, faster Monk focus taps, and tap-anywhere Archer timing."
+  "version_code": 16,
+  "version_name": "0.15.0-equipment-fidelity",
+  "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.15.0/fables-godot-preview.apk",
+  "apk_sha256": "0afc10618635279a9706df34c031abc86ebd28af76e9e05fc7344d9642fa9f42",
+  "apk_bytes": 128965102,
+  "notes": "Guardian and Holy Knight shields across angles, corrected rear weapon layering, restored Arcanist profile staff, and an Awakening rear-arm fix."
 }
