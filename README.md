@@ -1,6 +1,6 @@
 # Fables Android previews
 
-[Download Android preview 0.9.0 (APK, 112 MB)](https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.9.0/fables-godot-preview.apk)
+[Download Android preview 0.9.0 (APK, 113 MB)](https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.9.0/fables-godot-preview.apk)
 
 [Release notes](https://github.com/jtconforti/fables-previews/releases/tag/godot-preview-0.9.0)
 
