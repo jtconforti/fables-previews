@@ -1,0 +1,1 @@
+Native Godot capture of Holy Knight, Light Mage, Assassin and Dark Wizard in the live lane scene. The scripted review supplies technique grades to show the resulting signature and ultimate actions. The standard and S24-size captures are desktop renders. Character outfit and limb art reuse the existing Guardian and Arcanist assets.
