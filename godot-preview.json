@@ -2,10 +2,10 @@
   "schema_version": 1,
   "channel": "godot-preview",
   "package_id": "com.fables.godot.preview",
-  "version_code": 16,
-  "version_name": "0.15.0-equipment-fidelity",
-  "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.15.0/fables-godot-preview.apk",
-  "apk_sha256": "0afc10618635279a9706df34c031abc86ebd28af76e9e05fc7344d9642fa9f42",
+  "version_code": 17,
+  "version_name": "0.16.0-art-movement",
+  "apk_url": "https://github.com/jtconforti/fables-previews/releases/download/godot-preview-0.16.0/fables-godot-preview.apk",
+  "apk_sha256": "3940689fc6c19d4e7d6b2ec88e178fbe294ad49208987abf8b691ae641292333",
   "apk_bytes": 128965102,
-  "notes": "Guardian and Holy Knight shields across angles, corrected rear weapon layering, restored Arcanist profile staff, and an Awakening rear-arm fix."
+  "notes": "Shorter bodies, cleaner diagonal strides, distinct Guardian visuals, tap-to-follow allies, no route lines, and lane switching without an extra move order."
 }
