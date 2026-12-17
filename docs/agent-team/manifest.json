@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "project": "fables-previews",
   "repository": "jtconforti/fables-previews",
   "platform": "public-distribution",
@@ -29,5 +29,8 @@
   ],
   "startup": ".codex/config.toml",
   "existingGuidance": "preserved",
-  "permissionModel": "inherited from parent session"
+  "permissionModel": "inherited from parent session",
+  "reasoningEffort": "high",
+  "modelPolicy": "retain selected compatible model",
+  "acceptance": "business outcome plus observable evidence and applicable safety invariants"
 }

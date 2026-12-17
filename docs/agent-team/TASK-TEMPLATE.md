@@ -19,3 +19,15 @@ Status: proposed / active / blocked / awaiting review / verified
 - Next action, owner and review date:
 
 Use synthetic/redacted evidence. Preserve client-specific records in their owning authorized system.
+
+## Acceptance and evidence matrix
+
+| Criterion | Customer/business outcome | Baseline/target or unknown | Observable pass/fail | Safety/data invariant | Evidence/environment | Accountable role | Result |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+## Gate disposition
+
+- Required specialist reviews and stable review SHA:
+- Failed/unverified mandatory criteria and serious findings (HOLD):
+- Owner's explicit residual-risk disposition, if any (does not turn unverified behavior into verified):
+- Criteria/reviews invalidated by subsequent changes and recheck results:

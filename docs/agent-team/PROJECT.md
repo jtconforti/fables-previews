@@ -1,4 +1,4 @@
-<!-- agent-team 1.0.0; generated from portfolio-agent-operations -->
+<!-- agent-team 1.1.0; generated from portfolio-agent-operations -->
 # Fables Preview Distribution
 
 Purpose: Distribute Fables Android preview releases and update metadata without publishing private source.
