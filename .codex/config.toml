@@ -1,0 +1,14 @@
+# Agent team 1.1.0. Merge deliberately with any existing local config.
+# Permissions, models and connector access remain session/owner controlled.
+model_reasoning_effort = "high"
+
+developer_instructions = """
+Read docs/agent-team/OPERATING.md and docs/agent-team/PROJECT.md before substantial work.
+Follow existing applicable AGENTS.md and canonical project guidance. Preserve active branches and uncommitted work.
+Act as orchestrator unless the user assigns another role. Use configured specialist agents for bounded work when relevant.
+"""
+
+[agents]
+enabled = true
+default_subagent_reasoning_effort = "high"
+max_concurrent_threads_per_session = 3

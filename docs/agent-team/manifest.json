@@ -1,0 +1,36 @@
+{
+  "version": "1.1.0",
+  "project": "fables-previews",
+  "repository": "jtconforti/fables-previews",
+  "platform": "public-distribution",
+  "roles": [
+    "coo",
+    "product_manager",
+    "technical_architect",
+    "developer",
+    "qa",
+    "secops",
+    "data_privacy_officer",
+    "marketing_director",
+    "release_operations",
+    "evidence_librarian"
+  ],
+  "skills": [
+    "coordinate-delivery",
+    "plan-feature",
+    "review-architecture",
+    "implement-change",
+    "verify-change",
+    "review-security-operations",
+    "review-data-privacy",
+    "review-customer-experience",
+    "prepare-release",
+    "record-handoff"
+  ],
+  "startup": ".codex/config.toml",
+  "existingGuidance": "preserved",
+  "permissionModel": "inherited from parent session",
+  "reasoningEffort": "high",
+  "modelPolicy": "retain selected compatible model",
+  "acceptance": "business outcome plus observable evidence and applicable safety invariants"
+}

@@ -1,0 +1,8 @@
+---
+name: verify-change
+description: Independently test a completed change against acceptance criteria and platform-specific risks.
+---
+
+Start with the acceptance brief and pinned SHA/snapshot. Read docs/agent-team/PROJECT.md's QA lens and choose tests that could falsify the intended behavior. Verify primary behavior, meaningful negative cases, regressions and data/permission boundaries. Use rendered artifacts for UI/visual claims and real target/device evidence for claims that require it. Report each criterion as passed, failed or unverified with evidence. Findings need severity, reproduction, expected/actual and affected path. Do not label mocked/API/local evidence as device, production or packaged validation.
+
+Tie each material acceptance criterion to a customer/business outcome, observable pass/fail condition, evidence type/environment and accountable role. Use known baselines and targets; label missing values unknown or proposed rather than fabricating metrics. Turn relevant security, privacy and data-loss invariants into acceptance criteria before implementation. Independent review starts from the brief and pinned evidence, without the developer's conclusion supplied as the expected answer. Recheck affected criteria after fixes or baseline changes. Failed mandatory acceptance or confirmed critical/high security or data-loss findings mean HOLD until resolved or explicitly dispositioned by the owner within existing project gates; do not silently accept risk or label unverified high-risk behavior complete. Keep routine technical choices autonomous and the team proportionate to the task.
